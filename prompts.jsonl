@@ -1,0 +1,24 @@
+{"id": "01-ru", "lang": "ru", "prompt": "Открой календарь", "reference": "Открой календарь", "slots": {"calendar": "календарь"}}
+{"id": "01-en", "lang": "en", "prompt": "Open the calendar", "reference": "Open the calendar", "slots": {"calendar": "calendar"}}
+{"id": "02-ru", "lang": "ru", "prompt": "Покажи встречи на завтра", "reference": "Покажи встречи на завтра", "slots": {"date": "завтра"}}
+{"id": "02-en", "lang": "en", "prompt": "Show my meetings for tomorrow", "reference": "Show my meetings for tomorrow", "slots": {"date": "tomorrow"}}
+{"id": "03-ru", "lang": "ru", "prompt": "Перейди на вторую вкладку", "reference": "Перейди на вторую вкладку", "slots": {"ordinal": "вторую"}}
+{"id": "03-en", "lang": "en", "prompt": "Switch to the second tab", "reference": "Switch to the second tab", "slots": {"ordinal": "second"}}
+{"id": "04-ru", "lang": "ru", "prompt": "Выбери третий файл", "reference": "Выбери третий файл", "slots": {"ordinal": "третий"}}
+{"id": "04-en", "lang": "en", "prompt": "Select the third file", "reference": "Select the third file", "slots": {"ordinal": "third"}}
+{"id": "05-ru", "lang": "ru", "prompt": "Не закрывай окно", "reference": "Не закрывай окно", "slots": {"negation": "не"}}
+{"id": "05-en", "lang": "en", "prompt": "Do not close the window", "reference": "Do not close the window", "slots": {"negation": "not"}}
+{"id": "06-ru", "lang": "ru", "prompt": "Не отправляй письмо", "reference": "Не отправляй письмо", "slots": {"negation": "не"}}
+{"id": "06-en", "lang": "en", "prompt": "Do not send the email", "reference": "Do not send the email", "slots": {"negation": "not"}}
+{"id": "07-ru", "lang": "ru", "prompt": "Открой Гитхаб Десктоп", "reference": "Открой GitHub Desktop", "slots": {"app": "GitHub Desktop"}}
+{"id": "07-en", "lang": "en", "prompt": "Open GitHub Desktop", "reference": "Open GitHub Desktop", "slots": {"app": "GitHub Desktop"}}
+{"id": "08-ru", "lang": "ru", "prompt": "Запусти Гугл Хром", "reference": "Запусти Google Chrome", "slots": {"app": "Google Chrome"}}
+{"id": "08-en", "lang": "en", "prompt": "Launch Google Chrome", "reference": "Launch Google Chrome", "slots": {"app": "Google Chrome"}}
+{"id": "09-ru", "lang": "ru", "prompt": "Открой Телеграм", "reference": "Открой Telegram", "slots": {"app": "Telegram"}}
+{"id": "09-en", "lang": "en", "prompt": "Open Telegram", "reference": "Open Telegram", "slots": {"app": "Telegram"}}
+{"id": "10-ru", "lang": "ru", "prompt": "Прокрути страницу вниз", "reference": "Прокрути страницу вниз", "slots": {"direction": "вниз"}}
+{"id": "10-en", "lang": "en", "prompt": "Scroll the page down", "reference": "Scroll the page down", "slots": {"direction": "down"}}
+{"id": "11-ru", "lang": "ru", "prompt": "Выдели первую строку", "reference": "Выдели первую строку", "slots": {"ordinal": "первую"}}
+{"id": "11-en", "lang": "en", "prompt": "Select the first line", "reference": "Select the first line", "slots": {"ordinal": "first"}}
+{"id": "12-ru", "lang": "ru", "prompt": "Найди отчёт за декабрь", "reference": "Найди отчёт за декабрь", "slots": {"month": "декабрь"}}
+{"id": "12-en", "lang": "en", "prompt": "Find the report for December", "reference": "Find the report for December", "slots": {"month": "December"}}
